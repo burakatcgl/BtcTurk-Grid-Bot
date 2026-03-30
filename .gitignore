@@ -1,0 +1,11 @@
+# Environments
+.env
+prv.env
+.venv
+env/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
